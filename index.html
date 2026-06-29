@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+
+<meta charset="UTF-8">
+
+<title>EKF4 Analyzer</title>
+
+<link rel="stylesheet" href="style.css">
+
+<script src="lib/plotly.min.js"></script>
+
+</head>
+
+<body>
+
+<h2>ArduPilot EKF4 Analyzer</h2>
+
+<input type="file" id="binFile">
+
+<button id="processBtn">
+Process BIN
+</button>
+
+<hr>
+
+<div id="stats"></div>
+
+<div id="graph"></div>
+
+<script src="data.js"></script>
+<script src="parser.js"></script>
+<script src="stats.js"></script>
+<script src="graph.js"></script>
+<script src="script.js"></script>
+
+</body>
+</html>
